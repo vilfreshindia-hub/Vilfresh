@@ -1,0 +1,6 @@
+{
+  "name": "VilFresh",
+  "description": "Premium Farm-to-Table milk, dairy, and fresh produce subscription platform with 162-minute delivery and social impact tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
